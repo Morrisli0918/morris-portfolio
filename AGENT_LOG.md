@@ -22,6 +22,8 @@ Date: December 17, 2026 (Central Time)
 
 7. The user asked for a design refresh inspired by a Wix template. Its exact preview was unavailable, so Codex used original editorial styling, a new professional profile header and résumé-style education/experience section, a featured analytics project, eight project-tool lists, and eight business question/approach/takeaway summaries. The existing detailed case studies, source attributions and contact information were preserved. A name monogram was used as the visual profile treatment. The change was prepared on a separate branch for Codex and Claude review.
 
+8. The user confirmed that the profile should remain text-based with a name monogram and asked about LinkedIn. Codex confirmed the previously provided public profile and added its link to Contact. On PR #4, Codex found no actionable issues. Claude returned a successful analysis but the GitHub Action rejected it for using ten turns beyond its eight-turn cap. The cap was raised to twelve, keeping the existing read-only tools and job timeout.
+
 ## Verification notes
 
 Internal anchor targets and work-item count were programmatically checked. Values displayed on the page were taken from the identified coursework and resume; individual survey responses and confidential operational or client records were not published. The automated reviewers had offline read-only access and did not independently validate external links or original underlying datasets. The workflow logs and PR comments contain each review and the ensuing edits.
