@@ -18,6 +18,8 @@ Date: December 17, 2026 (Central Time)
 
 5. The third review found no actionable Codex regressions. Claude suggested moving Contact into the main landmark and attributing the survey difference to the reflection because the original category counts were not retained. Codex made both changes.
 
+6. Both final reviews of PR #2 passed. After the first public deployment, Codex tested the rendered site at 1280px and at 390px and 320px phone widths. The browser rendered all eight work items with working internal anchors and no horizontal page overflow. At 320px the first visual card was cropped by five pixels, so Codex changed its decorative area to grow naturally at narrow widths and opened a follow-up PR.
+
 ## Verification notes
 
 Internal anchor targets and work-item count were programmatically checked. Values displayed on the page were taken from the identified coursework and resume; individual survey responses and confidential operational or client records were not published. The automated reviewers had offline read-only access and did not independently validate external links or original underlying datasets. The workflow logs and PR comments contain each review and the ensuing edits.
