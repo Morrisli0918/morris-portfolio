@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Morris Lee — business analytics graduate student. A portfolio of data, business, and analytical communication projects.">
+<title>Morris Lee | Business Analytics Portfolio</title>
+<style>
+:root{--paper:#f7f5ed;--ink:#173831;--muted:#50655f;--line:#c9d2c5;--white:#fffef9;--orange:#a84a25;--max:1120px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-underline-offset:4px}
+a:hover{color:#7d3d22}
+a:focus-visible,button:focus-visible{outline:3px solid #a84a25;outline-offset:4px}
+.wrap{max-width:var(--max);width:calc(100% - 72px);margin:auto}
+header{background:var(--paper);border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:72px}
+.brand{font:700 1.45rem Georgia,serif;text-decoration:none;letter-spacing:-.04em}
+.navlinks{display:flex;gap:26px;flex-wrap:wrap;align-items:center}
+.navlinks a{text-decoration:none;font-weight:600;font-size:.92rem}
+.navlinks a:hover{text-decoration:underline}
+.hero{padding:92px 0 74px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:56px;align-items:center}
+.kicker,.eyebrow{font-size:.76rem;letter-spacing:.12em;font-weight:750;text-transform:uppercase;color:var(--muted)}
+h1,h2,h3,p{margin-top:0}
+h1,h2{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.045em;font-weight:400;line-height:1.08}
+h1{font-size:clamp(3.3rem,7.2vw,6.35rem);margin:14px 0 22px}
+h1 em{font-weight:400;color:#486b54}
+h2{font-size:clamp(2.35rem,5vw,3.8rem);margin-bottom:16px}
+h3{line-height:1.25;font-size:1.36rem;letter-spacing:-.025em}
+.intro{font-size:1.13rem;color:var(--muted);max-width:640px}
+.button{display:inline-block;background:var(--ink);color:white;border:1px solid var(--ink);padding:11px 18px;border-radius:6px;text-decoration:none;font-weight:650}
+.button:hover{background:#365c48;color:white}
+.button.secondary{background:transparent;color:var(--ink)}
+.button.secondary:hover{background:#e3ebdf}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.hero-aside{padding:32px;background:#e5ecdf;border:1px solid #ccd9c7;border-radius:8px;min-width:0}
+.hero-aside .large{font:400 2.45rem/1.05 Georgia,serif;letter-spacing:-.04em;margin:14px 0 24px}
+.stack{display:grid;gap:0;margin:0}
+.stack div{border-top:1px solid #c9d7c5;padding:12px 0;display:flex;justify-content:space-between;gap:10px;font-size:.9rem}
+.stack dt{color:var(--muted)}
+.stack dd{margin:0;text-align:right;font-weight:650;overflow-wrap:anywhere}
+.section{padding:65px 0;border-top:1px solid var(--line)}
+.section-head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:25px}
+.section-head p{max-width:440px;color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{border:1px solid var(--line);border-radius:8px;background:var(--white);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.card-art{height:145px;background:#e4ebdf;border-bottom:1px solid var(--line);padding:22px;display:flex;align-items:center;justify-content:center;gap:18px;overflow:hidden}
+.card-art>div{min-width:0}
+.card:nth-child(3n+2) .card-art{background:#efdfcc}
+.card:nth-child(3n+3) .card-art{background:#dce7e7}
+.card-body{padding:24px;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin:8px 0 9px}
+.card-body p{color:var(--muted);margin-bottom:18px;font-size:.95rem}
+.card-body a{font-weight:700;margin-top:auto}
+.metric{font:400 clamp(1.8rem,4vw,3.1rem)/1 Georgia,serif;letter-spacing:-.045em}
+.metric-label{font-size:.78rem;color:var(--muted);display:block;margin-top:7px}
+.mini{flex:1;max-width:220px;min-width:0}
+.mini i{display:block;height:12px;border-radius:2px;background:#3b7558;margin:9px 0}
+.tiletext{font:600 1.05rem/1.25 system-ui,sans-serif;border-left:2px solid #52765b;padding-left:15px;min-width:0}
+.tiletext span{display:block;color:var(--muted);font-size:.77rem;font-weight:500;margin-top:8px}
+.details{display:grid;gap:26px}
+.case{background:var(--white);border:1px solid var(--line);border-radius:9px;padding:32px;scroll-margin-top:22px}
+.case:target{outline:2px solid #738d74;outline-offset:3px}
+.case h3{font:400 clamp(1.65rem,3vw,2.4rem)/1.16 Georgia,serif;margin:8px 0 12px}
+.case p{max-width:870px}
+.case-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:start}
+.case-layout>*{min-width:0}
+.subhead{font-weight:750;font-size:1rem;margin:16px 0 8px}
+.case .source{font-size:.84rem;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin:22px 0 0;overflow-wrap:anywhere}
+.statline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.stat{border:1px solid var(--line);padding:13px;border-radius:6px;background:#f1f5eb;min-width:0}
+.stat strong{display:block;font:400 clamp(1.3rem,3.2vw,2.1rem)/1.15 Georgia,serif;overflow-wrap:anywhere}
+.stat small{display:block;color:var(--muted);line-height:1.3;margin-top:7px;overflow-wrap:anywhere}
+.chart{background:#f5f6ef;border:1px solid var(--line);border-radius:7px;padding:17px;margin:12px 0}
+.chart-title{font-weight:700;font-size:.95rem;margin:0 0 14px}
+.bar-row{display:grid;grid-template-columns:minmax(76px,1fr) minmax(64px,2.5fr) 4.4rem;gap:8px;align-items:center;margin:10px 0;font-size:.82rem}
+.bar-track{height:16px;border-radius:2px;background:#dce3d9;overflow:hidden}
+.bar{display:block;height:100%;background:#3b7558;border-radius:2px}
+.bar.orange{background:#a84a25}
+.bar-value{text-align:right;font-variant-numeric:tabular-nums;font-weight:650}
+.chart-note{color:var(--muted);font-size:.78rem;line-height:1.4;margin:12px 0 0}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.flow div{border:1px solid var(--line);background:#f1f5eb;padding:12px;border-radius:5px;font-size:.82rem;overflow-wrap:anywhere}
+.flow strong{display:block;margin-bottom:5px}
+.data-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.82rem;margin:12px 0}
+.data-table th,.data-table td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);overflow-wrap:anywhere;vertical-align:top}
+.data-table th{background:#e4ebdf}
+.data-table caption{text-align:left;font-weight:700;margin-bottom:5px}
+pre{background:#243e36;color:#f7f5ed;white-space:pre-wrap;overflow-wrap:anywhere;padding:14px;border-radius:6px;font-size:.83rem;line-height:1.5}
+code{font-family:ui-monospace,monospace}
+.contact{background:var(--ink);color:#f7f5ed;padding:52px 0}
+.contact h2{margin-bottom:10px}
+.contact p{color:#d6e3d5}
+.contact a{color:#d5e9c7;font-weight:650;overflow-wrap:anywhere}
+.contact a:focus-visible{outline-color:#d5e9c7}
+.contact a:hover{color:#fff}
+.contact .wrap{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}
+footer{padding:23px 0;color:var(--muted);font-size:.82rem}
+.skip{position:absolute;top:-100px;left:10px;padding:8px;background:white;z-index:5}
+.skip:focus{top:10px}
+@media(max-width:760px){
+ .wrap{width:calc(100% - 32px)}
+ .hero{grid-template-columns:1fr;gap:25px;padding:54px 0 44px}
+ .hero-aside{padding:22px}
+ .section{padding:46px 0}
+ .section-head{display:block}
+ .section-head p{margin-top:10px}
+ .grid,.case-layout,.contact .wrap{grid-template-columns:1fr}
+ .grid{gap:14px}
+ .case{padding:20px}
+ .navlinks{gap:13px}
+ .navlinks a{font-size:.84rem}
+ nav{gap:8px;min-height:60px}
+ .brand{font-size:1.2rem}
+ .card-art{height:125px}
+ .card-body{padding:20px}
+ .bar-row{grid-template-columns:78px minmax(35px,1fr) 48px;font-size:.75rem}
+ .stat{padding:9px}
+ .stat small{font-size:.75rem}
+ .flow{gap:6px}
+ .flow div{padding:8px;font-size:.75rem}
+ .contact{padding:38px 0}
+}
+@media(max-width:420px){
+ .statline{grid-template-columns:1fr}
+ .stat{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+ .stat small{margin:0;text-align:right}
+ .flow{grid-template-columns:1fr}
+ .card-art{padding:16px;gap:12px}
+ .metric{font-size:2rem}
+ .navlinks{gap:10px}
+ .hero h1{font-size:clamp(2.9rem,13vw,3.5rem)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#top">Morris Lee.</a><div class="navlinks"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav></header>
+<main id="main">
+<section class="wrap hero" id="about">
+<div><p class="kicker">Business analytics · Champaign, Illinois</p><h1>Hi, I’m<br>Morris <em>Lee.</em></h1><p class="intro">I’m a graduate student in Business Analytics at the University of Illinois Urbana-Champaign. I enjoy using data to investigate business questions, communicate trade-offs and build tools people can actually use.</p><p>My interests include business intelligence, marketing analytics, data visualization and reliable analytical workflows.</p><div class="actions"><a class="button" href="#work">Explore my work</a><a class="button secondary" href="mailto:yuntsel2@illinois.edu">Get in touch</a></div></div>
+<aside class="hero-aside" aria-label="Background and skills"><p class="eyebrow">Education &amp; toolkit</p><p class="large">Business insight through data.</p><dl class="stack"><div><dt>Graduate study</dt><dd>MS Business Analytics<br>Gies College of Business</dd></div><div><dt>Undergraduate</dt><dd>BBA · Fu Jen Catholic University</dd></div><div><dt>Analysis</dt><dd>Python · SQL · Excel · SPSS</dd></div><div><dt>Visualization</dt><dd>Power BI · Data storytelling</dd></div></dl></aside>
+</section>
+<section class="section" id="work"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow">Selected work</p><h2>Projects &amp; reflections</h2></div><p>Eight items across analytics, research, communication and leadership. Each opens to a short case study or reflection.</p></div>
+<div class="grid">
+<article class="card"><div class="card-art" aria-hidden="true"><div><div class="metric">35,442</div><span class="metric-label">recorded home sales</span></div><div class="tiletext">18 cities<br>11 university areas<span>Recorded transactions</span></div></div><div class="card-body"><span class="eyebrow">Web analytics · 2026</span><h3>College-town home sales</h3><p>Interactive exploration of residential transactions across 18 cities and 11 university areas.</p><a href="#housing" aria-label="Read case study: College-town home sales">Read case study →</a></div></article>
+<article class="card"><div class="card-art" aria-hidden="true"><div><div class="metric">84%</div><span class="metric-label">S&amp;P 500 ten-year windows won</span></div><div class="mini"><i style="width:84%"></i><i style="width:78%"></i><i style="width:80%"></i></div></div><div class="card-body"><span class="eyebrow">Finance analytics · Team project</span><h3>Investment timing and risk</h3><p>Compare investing at once with monthly contributions across three equity markets.</p><a href="#investment" aria-label="Read case study: Investment timing and risk">Read case study →</a></div></article>
+<article class="card"><div class="card-art" aria-hidden="true"><div class="metric">24 − 6<br><span style="color:#a84a25">= 18</span></div><div class="tiletext">Scan → Record → Query<span>Inventory movement example</span></div></div><div class="card-body"><span class="eyebrow">SQL · Systems design</span><h3>From barcodes to inventory insight</h3><p>A warehouse example showing how scan events become actionable stock information.</p><a href="#inventory" aria-label="Read case study: From barcodes to inventory insight">Read case study →</a></div></article>
+<article class="card"><div class="card-art" aria-hidden="true"><div><div class="metric">493</div><span class="metric-label">valid survey responses</span></div><div class="mini"><i style="width:100%"></i><i style="width:97.6%"></i></div></div><div class="card-body"><span class="eyebrow">Marketing analytics · Capstone</span><h3>Honolulu Cafe marketing strategy</h3><p>Consumer research translated into marketing recommendations for a restaurant in Taiwan.</p><a href="#marketing" aria-label="Read case study: Honolulu Cafe marketing strategy">Read case study →</a></div></article>
+<article class="card"><div class="card-art" aria-hidden="true"><div><div class="metric">17</div><span class="metric-label">UIUC student responses</span></div><div class="tiletext">Place<br>Focus<br>Productivity</div></div><div class="card-body"><span class="eyebrow">Survey design · Team project</span><h3>Where graduate students study</h3><p>Survey design, response collection and presentation of study-location preferences.</p><a href="#survey" aria-label="Read case study: Where graduate students study">Read case study →</a></div></article>
+<article class="card"><div class="card-art" aria-hidden="true"><div><div class="metric">$12k</div><span class="metric-label">audience decision scenario</span></div><div class="tiletext">Today or<br>each month?<span>Communication design</span></div></div><div class="card-body"><span class="eyebrow">Business communication · 2026</span><h3>Explaining investment trade-offs</h3><p>An individual presentation that turns financial findings into a clear audience decision.</p><a href="#communication" aria-label="Read case study: Explaining investment trade-offs">Read case study →</a></div></article>
+<article class="card"><div class="card-art" aria-hidden="true"><div class="tiletext">Test<br>Report<br>Recheck<span>Operational quality</span></div><div class="metric">QA</div></div><div class="card-body"><span class="eyebrow">Professional reflection · 2021–22</span><h3>Quality begins with questions</h3><p>A reflection on testing a grading-system upgrade and escalating possible exceptions.</p><a href="#quality" aria-label="Read reflection: Quality begins with questions">Read reflection →</a></div></article>
+<article class="card"><div class="card-art" aria-hidden="true"><div><div class="metric">5 → 30</div><span class="metric-label">approximate active membership</span></div><div class="mini"><i style="width:17%"></i><i style="width:100%"></i></div></div><div class="card-body"><span class="eyebrow">Leadership reflection · 2020–21</span><h3>Rebuilding a volunteer team</h3><p>Recruitment, onboarding and communication in a community education organization.</p><a href="#leadership" aria-label="Read reflection: Rebuilding a volunteer team">Read reflection →</a></div></article>
+</div></div></section>
+<section class="section" aria-labelledby="case-title"><div class="wrap"><p class="eyebrow">Behind the work</p><h2 id="case-title">Case studies</h2><div class="details">
+<article class="case" id="housing"><p class="eyebrow">ACCY 593 · Individual website project</p><h3>College-town home sales</h3><p>I directed coding agents to develop an interactive site that answers ten questions about home prices, market time, property taxes, sales volume and distance from campus. I iterated on filters, comparison charts and map interactions. An independent SQLite calculation run by the coding agent cross-checked the reported answers.</p><div class="statline"><div class="stat"><strong>35,442</strong><small>recorded sales</small></div><div class="stat"><strong>18</strong><small>cities</small></div><div class="stat"><strong>11</strong><small>university areas</small></div></div><div class="case-layout"><div><p class="subhead">How the explorer works</p><div class="flow"><div><strong>Filter</strong>City, year, bedrooms, price, distance</div><div><strong>Compare</strong>Median price and market time</div><div><strong>Inspect</strong>Map, histogram, sort and CSV</div></div><p>The standard price scope is $10,000 to $5,000,000. Market time is computed from list and contract dates when both are present.</p></div><div><p class="subhead">Explore the actual work</p><p>The live site includes all ten analytical questions, an interactive map and a cross-city comparison view.</p><div class="actions"><a class="button" href="https://morrisli0918.github.io/campus-home-sales-site/">Open project</a><a class="button secondary" href="https://github.com/Morrisli0918/campus-home-sales-site">Source code</a></div></div></div><p class="source">Source: College-town home sales dataset, v1.0 (2026), University of Illinois–Deloitte Foundation Center for Business Emerging Technologies. Implementation with GitHub Copilot, Codex and Claude. Figures and methods from the <a href="https://github.com/Morrisli0918/campus-home-sales-site/blob/main/README.md">project README</a>.</p></article>
+<article class="case" id="investment"><p class="eyebrow">BDI 513 · Team Hot Pot · Fall 2026</p><h3>Invest all at once or spread purchases out?</h3><p>Our team studied the trade-off between time in the market and exposure to a bad entry point using historical price indices from January 2000 to November 2026. We compared multiple schedules with equal contributions, including dollar-cost averaging (DCA). My presentation portion explained the 12-month spreading scenario, the final decision trade-offs and the study’s limitations.</p><div class="case-layout"><div class="chart"><p class="chart-title">One-time investing beat monthly DCA</p><div role="img" aria-label="Ten-year rolling window win rates: S&P 500 84%, Nikkei 225 78%, Hang Seng 80%"><div class="bar-row"><span>S&amp;P 500</span><div class="bar-track"><i class="bar" style="width:84%"></i></div><span class="bar-value">84%</span></div><div class="bar-row"><span>Nikkei 225</span><div class="bar-track"><i class="bar" style="width:78%"></i></div><span class="bar-value">78%</span></div><div class="bar-row"><span>Hang Seng</span><div class="bar-track"><i class="bar" style="width:80%"></i></div><span class="bar-value">80%</span></div></div><p class="chart-note">Ten-year windows starting each month. USD price indices; percentages rounded as in the presentation.</p></div><div class="chart"><p class="chart-title">S&amp;P 500 worst decline from starting wealth</p><div role="img" aria-label="First year: immediate investment 50.3%, spreading 37.7% loss. Full ten years: immediate 54.7%, spreading 52.6% loss."><div class="bar-row"><span>1 yr · Now</span><div class="bar-track"><i class="bar orange" style="width:50.3%"></i></div><span class="bar-value">−50.3%</span></div><div class="bar-row"><span>1 yr · Spread</span><div class="bar-track"><i class="bar" style="width:37.7%"></i></div><span class="bar-value">−37.7%</span></div><div class="bar-row"><span>10 yr · Now</span><div class="bar-track"><i class="bar orange" style="width:54.7%"></i></div><span class="bar-value">−54.7%</span></div><div class="bar-row"><span>10 yr · Spread</span><div class="bar-track"><i class="bar" style="width:52.6%"></i></div><span class="bar-value">−52.6%</span></div></div><p class="chart-note">203 ten-year windows; a $140,000 starting amount; uninvested cash counted at 0% interest.</p></div></div><p>Spreading purchases reduced the worst loss during the first year more than over the full ten-year period. The group reported that all 33 verification checks passed. The series is a historical price-index study with no fees or taxes, and the available history cannot test a 35-year window.</p><p class="source">Team project with Annie Luu, Mei-Shiuan Du and Yanxi Liu. Charts recreated from Team Hot Pot’s final presentation, slides 7, 10 and 11. Data: <a href="https://reference.wolfram.com/language/ref/FinancialData.html">Wolfram FinancialData</a> (daily closes and FX rates).</p></article>
+<article class="case" id="inventory"><p class="eyebrow">ESL 110/510 · Individual technical presentation</p><h3>From barcodes to inventory insight</h3><p>I developed an illustrative warehouse example to explain how a physical scan becomes a database record, and how SQL turns those records into a refill decision. I drew on the aggregation concepts I studied in BDI 475.</p><div class="case-layout"><div><table class="data-table"><caption>Example movement history</caption><thead><tr><th scope="col">Product</th><th scope="col">Bin</th><th scope="col">Change</th></tr></thead><tbody><tr><td>OAT32</td><td>A-12</td><td>+24 receive</td></tr><tr><td>OAT32</td><td>A-12</td><td>−6 pick</td></tr></tbody></table><div class="statline"><div class="stat"><strong>18</strong><small>cartons on hand</small></div><div class="stat"><strong>20</strong><small>refill threshold</small></div><div class="stat"><strong>Refill</strong><small>decision</small></div></div></div><div><p class="subhead">SQL: bins below the threshold</p><pre><code>SELECT product_id, bin_id,
+       SUM(quantity_change) AS on_hand
+FROM inventory_movements
+GROUP BY product_id, bin_id
+HAVING SUM(quantity_change) &lt; 20;</code></pre><p>Product IDs connect movement records to a product table. The query totals changes by bin, selecting A-12 because 18 is below 20. A refill of two cartons brings it to the threshold. The example assumes zero opening stock and a complete movement history.</p></div></div><p class="source">Illustrative records and query from my presentation. ChatGPT assisted with the scenario, SQL and slides. References: <a href="https://www.gs1us.org/upcs-barcodes-prefixes/how-to-use-your-upc-barcodes/barcoding-basics">GS1 US barcode basics</a>, <a href="https://www.postgresql.org/docs/current/tutorial-agg.html">PostgreSQL aggregate functions</a> and warehouse processing documentation from Oracle NetSuite.</p></article>
+<article class="case" id="marketing"><p class="eyebrow">Fu Jen Catholic University · Marketing capstone · 2023</p><h3>Honolulu Cafe integrated marketing strategy</h3><p>As team lead of six students, I coordinated our timeline, work allocation and faculty feedback for a Hong Kong-style restaurant in Taiwan. We collected consumer surveys and combined statistical findings with competitive and market research to develop recommendations.</p><div class="statline"><div class="stat"><strong>505</strong><small>responses collected</small></div><div class="stat"><strong>493</strong><small>valid responses</small></div><div class="stat"><strong>6</strong><small>team members</small></div></div><div class="case-layout"><div><p class="subhead">Research workflow</p><div class="flow"><div><strong>Collect</strong>Online and in person</div><div><strong>Analyze</strong>Excel, SPSS and statistical tests</div><div><strong>Recommend</strong>Segmentation and strategy</div></div><p>We used descriptive statistics, t-tests, ANOVA, regression, factor and cluster analysis. The final recommendations were presented at our department capstone competition.</p></div><div><table class="data-table"><caption>Recommendation themes</caption><thead><tr><th scope="col">Theme</th><th scope="col">Strategic objective</th></tr></thead><tbody><tr><td>Service</td><td>Improve the customer experience</td></tr><tr><td>Audience</td><td>Acquire younger customers</td></tr><tr><td>Digital</td><td>Strengthen word-of-mouth</td></tr><tr><td>Channels</td><td>Explore expansion opportunities</td></tr></tbody></table></div></div><p class="source">Team capstone; summary based on my professional resume and project experience. The survey counts are reported in my resume. The table paraphrases recommendation themes; underlying respondent-level data and teammate materials are omitted.</p></article>
+<article class="case" id="survey"><p class="eyebrow">ESL 110/510 · Student survey · Fall 2026</p><h3>Where graduate students prefer to study</h3><p>In a two-person project, we investigated study-space preferences and how students perceive their productivity. We collected 17 UIUC student responses. I worked with my teammate on the presentation structure and the chart design, selecting a visual treatment that helped audiences compare responses.</p><div class="case-layout"><div><table class="data-table"><caption>Three research questions and measures</caption><thead><tr><th scope="col">Research question</th><th scope="col">Measure</th></tr></thead><tbody><tr><td>Preferred place?</td><td>Single-selection location</td></tr><tr><td>Why choose it?</td><td>Open response and 1–5 factor ratings</td></tr><tr><td>Perceived productivity?</td><td>Focus, task completion and relative output</td></tr></tbody></table></div><div class="chart"><p class="chart-title">What the comparison showed</p><div class="statline"><div class="stat"><strong>17</strong><small>responses</small></div><div class="stat"><strong>~1</strong><small>reported response gap</small></div><div class="stat"><strong>2</strong><small>locations compared</small></div></div><p>The presentation reflection reported a one-response difference between home/dorm and library preferences. The sample was small, so we treated this as a descriptive observation about participants.</p><p class="chart-note">The original counts for individual locations were not available, so this observation is attributed to the project reflection.</p></div></div><p>Our questionnaire also covered noise, travel time, seating, lighting, power outlets and internet access. This helped connect preferences to practical decisions about study environments.</p><p class="source">Group survey with Linhan Pan. Reconstructed question framework from the survey questionnaire and my self-reflection. Generative AI assisted question drafting and revisions.</p></article>
+<article class="case" id="communication"><p class="eyebrow">ESL 521 · Individual business presentation · Fall 2026</p><h3>Explaining financial trade-offs to an audience</h3><p>For my business communication presentation, I adapted results from our BDI 513 team study into a four-minute explanation of investment timing. The purpose was to make uncertainty, risk and return understandable to people without a quantitative finance background.</p><div class="case-layout"><div class="chart"><p class="chart-title">Audience opening prompt</p><div class="statline"><div class="stat"><strong>$12k</strong><small>invest once</small></div><div class="stat"><strong>$1k</strong><small>monthly amount</small></div><div class="stat"><strong>12</strong><small>monthly installments</small></div></div><p>Ask audiences to vote, invite one reason for the choice, then explain what changes when identical totals enter the market at different times.</p></div><div class="chart"><p class="chart-title">Worst shortfall relative to contributions</p><div role="img" aria-label="S&P 500 historical example: one-time 51.8% loss; monthly 40.3% loss."><div class="bar-row"><span>One-time</span><div class="bar-track"><i class="bar orange" style="width:51.8%"></i></div><span class="bar-value">−51.8%</span></div><div class="bar-row"><span>Monthly</span><div class="bar-track"><i class="bar" style="width:40.3%"></i></div><span class="bar-value">−40.3%</span></div></div><p class="chart-note">S&amp;P 500 full-period schedules, January 2000 to November 2026; price index, dividends excluded. The opening $12,000 prompt is illustrative.</p></div></div><p>The structure progresses from the vote to a controlled comparison and a discussion of downside exposure. By using plain language and the same total contributed, the presentation helps audiences interpret the trade-offs behind the charts.</p><p class="source">My ESL 521 presentation, based on the Team Hot Pot analysis; the chart uses its reported historical values. Scenario adapted from <a href="https://syndication.finra.org/content/benefits-and-limitations-dollar-cost-averaging">FINRA</a>. ChatGPT assisted slide and speaker-note revisions.</p></article>
+<article class="case" id="quality"><p class="eyebrow">Professional reflection · College Entrance Examination Center · 2021–22</p><h3>Quality begins with questions</h3><p>At Taiwan’s College Entrance Examination Center, I supported examination operations and tested a major grading-system upgrade before rollout. I reported defects to the software vendor and reviewed zero-score responses for possible scoring or rule exceptions, escalating flagged cases for faculty review.</p><div class="flow"><div><strong>Observe</strong>Check expected versus actual behavior</div><div><strong>Escalate</strong>Record the issue and route it to the right owner</div><div><strong>Verify</strong>Retest and support the review process</div></div><p class="subhead">Reflection</p><p>Testing and exception review taught me to ask what a result represents and where it could go wrong. A value can meet a technical rule while still requiring business context. That lesson informs how I approach data validation today: define the expected result, investigate exceptions and make uncertainty visible before conclusions are shared.</p><p class="source">Reflective portfolio post based on my professional experience and resume. No examination records or confidential system details are included.</p></article>
+<article class="case" id="leadership"><p class="eyebrow">Leadership reflection · Shin-Shin Volunteer Service Team · 2020–21</p><h3>Rebuilding a volunteer team</h3><p>I served as a student leader and executive secretary in a rural-youth volunteer organization at Fu Jen Catholic University. As one of four student mentors, I helped recruit and onboard new volunteers, coordinate camp preparation and listen to concerns when disagreements arose.</p><div class="case-layout"><div class="chart"><p class="chart-title">Approximate active membership</p><div role="img" aria-label="Active members grew approximately from 5 to 30."><div class="bar-row"><span>Starting</span><div class="bar-track"><i class="bar" style="width:16.7%"></i></div><span class="bar-value">~5</span></div><div class="bar-row"><span>Later</span><div class="bar-track"><i class="bar" style="width:100%"></i></div><span class="bar-value">~30</span></div></div><p class="chart-note">Approximate organization-wide membership from my resume, representing a collective achievement.</p></div><div><p class="subhead">What teamwork taught me</p><p>Recruitment was only the first step. New members needed preparation, support and clear responsibilities. Listening to volunteers helped the leadership team understand where plans needed adjustment. I learned to communicate early, make work visible and give people room to address problems together.</p><p>I apply that lesson to group analytics projects: a shared plan and clear ownership make it easier to build reliable results.</p></div></div><p class="source">Reflective portfolio post based on my volunteer leadership experience and resume. The membership figures are approximate.</p></article>
+</div></div></section>
+<section id="contact" class="contact"><div class="wrap"><div><p class="eyebrow" style="color:#d5e9c7">Contact</p><h2>Let’s connect.</h2><p>Interested in business intelligence, marketing analytics and data-driven business projects.</p></div><div><a href="mailto:yuntsel2@illinois.edu">yuntsel2@illinois.edu</a><br><a href="https://github.com/Morrisli0918">GitHub · Morrisli0918 ↗</a></div></div></section>
+</main>
+<footer><div class="wrap">© 2026 Yun-Tse (Morris) Lee · Portfolio · <a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
