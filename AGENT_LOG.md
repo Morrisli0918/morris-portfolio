@@ -20,6 +20,8 @@ Date: December 17, 2026 (Central Time)
 
 6. Both final reviews of PR #2 passed. After the first public deployment, Codex tested the rendered site at 1280px and at 390px and 320px phone widths. The browser rendered all eight work items with working internal anchors and no horizontal page overflow. At 320px the first visual card was cropped by five pixels, so Codex changed its decorative area to grow naturally at narrow widths and opened a follow-up PR.
 
+7. The user asked for a design refresh inspired by a Wix template. Its exact preview was unavailable, so Codex used original editorial styling, a new professional profile header and résumé-style education/experience section, a featured analytics project, eight project-tool lists, and eight business question/approach/takeaway summaries. The existing detailed case studies, source attributions and contact information were preserved. A name monogram was used as the visual profile treatment. The change was prepared on a separate branch for Codex and Claude review.
+
 ## Verification notes
 
 Internal anchor targets and work-item count were programmatically checked. Values displayed on the page were taken from the identified coursework and resume; individual survey responses and confidential operational or client records were not published. The automated reviewers had offline read-only access and did not independently validate external links or original underlying datasets. The workflow logs and PR comments contain each review and the ensuing edits.
