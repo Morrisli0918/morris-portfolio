@@ -117,7 +117,7 @@ jobs:
             or post to GitHub. Return a markdown field with actionable findings and file and line
             evidence, or a short statement that no actionable findings were found. Avoid @mentions.
           claude_args: |
-            --tools "Read,Glob,Grep" --allowedTools "Read,Glob,Grep" --max-turns 8
+            --tools "Read,Glob,Grep" --allowedTools "Read,Glob,Grep" --max-turns 12
             --json-schema '{"type":"object","properties":{"markdown":{"type":"string"}},"required":["markdown"],"additionalProperties":false}'
 
       - name: Comment on the pull request

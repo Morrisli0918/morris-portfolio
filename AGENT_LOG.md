@@ -20,6 +20,14 @@ Date: December 17, 2026 (Central Time)
 
 6. Both final reviews of PR #2 passed. After the first public deployment, Codex tested the rendered site at 1280px and at 390px and 320px phone widths. The browser rendered all eight work items with working internal anchors and no horizontal page overflow. At 320px the first visual card was cropped by five pixels, so Codex changed its decorative area to grow naturally at narrow widths and opened a follow-up PR.
 
+7. The user asked for a design refresh inspired by a Wix template. Its exact preview was unavailable, so Codex used original editorial styling, a new professional profile header and résumé-style education/experience section, a featured analytics project, eight project-tool lists, and eight business question/approach/takeaway summaries. The existing detailed case studies, source attributions and contact information were preserved. A name monogram was used as the visual profile treatment. The change was prepared on a separate branch for Codex and Claude review.
+
+8. The user confirmed that the profile should remain text-based with a name monogram and asked about LinkedIn. Codex confirmed the previously provided public profile and added its link to Contact. On PR #4, Codex found no actionable issues. Claude returned a successful analysis but the GitHub Action rejected it for using ten turns, exceeding its eight-turn cap. The cap was raised to twelve, keeping the existing read-only tools and job timeout.
+
+9. Claude completed the follow-up review and suggested refining the project tools label, matching the skill lists and correcting the log wording. Codex confirmed that the education details and June 2023 graduation date were supported by the resume, omitted R for portfolio consistency, and applied all three editorial fixes.
+
+10. Both reviews completed successfully. Codex recommended adding the historical ten-year/monthly DCA qualifiers to the investment summary. Claude recommended restoring tablet spacing and matching the examination-center description to the singular grading-system upgrade in the resume. Codex applied those refinements.
+
 ## Verification notes
 
 Internal anchor targets and work-item count were programmatically checked. Values displayed on the page were taken from the identified coursework and resume; individual survey responses and confidential operational or client records were not published. The automated reviewers had offline read-only access and did not independently validate external links or original underlying datasets. The workflow logs and PR comments contain each review and the ensuing edits.
