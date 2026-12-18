@@ -26,6 +26,8 @@ Date: December 17, 2026 (Central Time)
 
 9. Claude completed the follow-up review and suggested refining the project tools label, matching the skill lists and correcting the log wording. Codex confirmed that the education details and June 2023 graduation date were supported by the resume, omitted R for portfolio consistency, and applied all three editorial fixes.
 
+10. Both reviews completed successfully. Codex recommended adding the historical ten-year/monthly DCA qualifiers to the investment summary. Claude recommended restoring tablet spacing and matching the examination-center description to the singular grading-system upgrade in the resume. Codex applied those refinements.
+
 ## Verification notes
 
 Internal anchor targets and work-item count were programmatically checked. Values displayed on the page were taken from the identified coursework and resume; individual survey responses and confidential operational or client records were not published. The automated reviewers had offline read-only access and did not independently validate external links or original underlying datasets. The workflow logs and PR comments contain each review and the ensuing edits.
